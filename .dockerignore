@@ -1,0 +1,92 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.so
+
+# Python virtual environments
+.env/
+.venv/
+venv/
+ENV/
+env/
+
+# Python wheel
+*.whl
+
+# pip metadata
+*.egg-info/
+.eggs/
+
+# Logs and runtime files
+*.log
+*.pid
+*.sqlite3
+
+# Node modules (if frontend work exists)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Editor folders
+.vscode/
+.idea/
+*.swp
+
+# Build output
+dist/
+build/
+coverage/
+htmlcov/
+
+# Docker artifacts
+Dockerfile
+docker-compose.override.yml
+docker-compose.dev.yml
+*.bak
+
+# Temporary files
+*.tmp
+*.bak
+*.orig
+
+# Don't send large backups or test dumps
+*.sql
+*.tar.gz
+*.zip
+*.tgz
+*.gz
+
+# Exclude __pycache__ from addons
+**/__pycache__/
+**/*.py[cod]
+
+# If you use local Odoo config or secrets 
+/odoo.conf
+*.conf
+.env.local
+.env.*.backup
+
+# Exclude Odoo source directories because they are volume mounted in stack.yml
+odoo/*
+!odoo/requirements.txt
+enterprise/*
+!enterprise/requirements.txt
+addons/
+
+# Optional: avoid copying test data and archives
+tests/
+test_data/
+archive/
+
+# Avoid copying README and docs if not needed
+README.md
+docs/
+
